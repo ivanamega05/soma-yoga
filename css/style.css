@@ -75,6 +75,7 @@ body {
     font-weight: normal;
 }
 
+
 .tekst p {
     font-size: 19px;
     margin-bottom: 30px;
@@ -301,4 +302,49 @@ body {
 
 .podnozje p {
     font-size: 14px;
+}
+
+@media (max-width: 768px) {
+
+    .zaglavlje {
+        flex-direction: column;
+    }
+
+    .pocetna {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .tekst {
+        width: 100%;
+    }
+
+    .pocetna img {
+        width: 100%;
+        height: auto;
+    }
+
+    .prednosti {
+        flex-direction: column;
+    }
+
+    .prednosti div {
+        width: 100%;
+    }
+
+    .programi {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .program {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+
+    .forma {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
 }
